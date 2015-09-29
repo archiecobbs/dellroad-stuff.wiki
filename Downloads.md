@@ -4,7 +4,7 @@ You can download **dellroad-stuff** from [Maven Central directly](http://search.
 <dependency>
     <groupId>org.dellroad</groupId>
     <artifactId>dellroad-stuff</artifactId>
-    <version>1.1.2</version>
+    <version>1.1.3</version>
 </dependency>
 ```
 
