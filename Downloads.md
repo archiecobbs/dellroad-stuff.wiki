@@ -1,10 +1,10 @@
-You can download **dellroad-stuff** from [Maven Central directly](http://search.maven.org/#search|ga|1|dellroad-stuff) or use this dependency in your build:
+You can download **dellroad-stuff** from [Maven Central directly](http://search.maven.org/#search|ga|1|g%3Aorg.dellroad%20AND%20a%3Adellroad-stuff*) or use this dependency in your build:
 
 ```
 <dependency>
     <groupId>org.dellroad</groupId>
     <artifactId>dellroad-stuff</artifactId>
-    <version>1.1.3</version>
+    <version>2.0.0</version>
 </dependency>
 ```
 
