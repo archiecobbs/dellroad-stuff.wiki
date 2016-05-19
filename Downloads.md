@@ -4,27 +4,27 @@ You can download **dellroad-stuff** from [Maven Central directly](http://search.
 <dependency>
     <groupId>org.dellroad</groupId>
     <artifactId>dellroad-stuff-main</artifactId>
-    <version>2.0.0</version>
+    <version>${dellroad-stuff.version}</version>
 </dependency>
 <dependency>
     <groupId>org.dellroad</groupId>
     <artifactId>dellroad-stuff-jibx</artifactId>
-    <version>2.0.0</version>
+    <version>${dellroad-stuff.version}</version>
 </dependency>
 <dependency>
     <groupId>org.dellroad</groupId>
     <artifactId>dellroad-stuff-pobj</artifactId>
-    <version>2.0.0</version>
+    <version>${dellroad-stuff.version}</version>
 </dependency>
 <dependency>
     <groupId>org.dellroad</groupId>
     <artifactId>dellroad-stuff-spring</artifactId>
-    <version>2.0.0</version>
+    <version>${dellroad-stuff.version}</version>
 </dependency>
 <dependency>
     <groupId>org.dellroad</groupId>
     <artifactId>dellroad-stuff-vaadin7</artifactId>
-    <version>2.0.0</version>
+    <version>${dellroad-stuff.version}</version>
 </dependency>
 
 ```
